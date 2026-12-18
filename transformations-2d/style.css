@@ -1,0 +1,28 @@
+/* Page */
+body { font-family: Arial, sans-serif; margin: 10px; }
+h1 { font-size: 22px; }
+h2 { font-size: 16px; }
+main { display: flex; gap: 20px; }
+
+/* Menu */
+.menu { width: 270px; flex-shrink: 0; }
+input { width: 50px; }
+.ligne { margin-bottom: 4px; }
+.ligne input { margin: 0 8px 0 4px; }
+.ligne strong { margin-right: 8px; }
+#message { font-weight: bold; }
+#exemples button { display: block; margin-bottom: 4px; }
+
+/* Résultats */
+/* Le graphique prend la place qui reste à droite du menu */
+.resultat { flex: 1; min-width: 0; }
+canvas { display: block; width: 100%; max-width: 600px; border: 1px solid black; }
+.trait { display: inline-block; width: 30px; border-top: 3px solid black; vertical-align: middle; }
+.trait.pointille { border-top: 2px dashed black; }
+td, th { border: 1px solid black; padding: 3px 8px; }
+
+/* Petit écran : le graphique passe au-dessus du menu */
+@media (max-width: 600px) {
+    main { flex-direction: column; }
+    .resultat { order: -1; width: 100%; }
+}

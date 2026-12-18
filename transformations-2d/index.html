@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Transformations matricielles en 2D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Transformations matricielles en 2D</h1>
+
+    <main>
+        <!-- Menu -->
+        <div class="menu">
+            <section>
+                <h2>1. Points du polygone</h2>
+                <div id="points"></div>
+                <button id="ajouter-point">Ajouter un point</button>
+            </section>
+
+            <section>
+                <h2>2. Transformation</h2>
+                <select id="choix" aria-label="Transformation"></select>
+                <div id="parametres"></div>
+                <button id="appliquer">Appliquer</button>
+            </section>
+
+            <p id="message" role="alert"></p>
+
+            <section>
+                <h2>3. Historique</h2>
+                <ol id="historique"></ol>
+                <button id="annuler">Annuler la dernière</button>
+                <button id="reinitialiser">Réinitialiser</button>
+            </section>
+
+            <section>
+                <h2>Exemples</h2>
+                <div id="exemples"></div>
+            </section>
+        </div>
+
+        <!-- Repère et résultats -->
+        <div class="resultat">
+            <canvas id="repere" width="1400" height="1200"></canvas>
+            <p class="legende">
+                <span class="trait pointille"></span> polygone original
+                <span class="trait"></span> polygone transformé
+            </p>
+            <div>
+                <div>
+                    <h2>Matrice composée</h2>
+                    <p id="produit"></p>
+                    <table id="matrice"></table>
+                </div>
+                <div>
+                    <h2>Sommets</h2>
+                    <table id="sommets"></table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/matrices.js"></script>
+    <script src="js/affichage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
